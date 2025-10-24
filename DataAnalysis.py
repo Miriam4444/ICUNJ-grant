@@ -1,7 +1,5 @@
 import math
 from collections import Counter
-import numpy as np
-
 
 
 class DataAnalysis:
@@ -10,13 +8,13 @@ class DataAnalysis:
         self.valid_data = True
         self.max_difference = .1 #max_difference is how far away from an integer multiple we're considering to be a good value
 
-    def checkIfClose(self, number : float) -> float:
+    def checkIfClose(self, number):
         closest_int = round(number)
         if abs(closest_int - number) <= self.max_difference:
             number = closest_int
         return number
     
-    def checkIfDecimalClose(self, decimal : float, roundingPlace : int = None, threshold : float = None) -> None:
+    def checkIfDecimalClose(self, decimal, roundingPlace = None, threshold = None):
         if threshold == None:
             threshold = 10**(-(roundingPlace))
         if roundingPlace == None:
@@ -28,7 +26,7 @@ class DataAnalysis:
                 self.array.remove(value)
             
     @staticmethod
-    def findDuplicates(array : list):
+    def findDuplicates(array):
         counts = Counter(array)  # Count the amount of occurrences of each value
         duplicates = 0
         seen = set()  # Track already seen values in set()
@@ -43,9 +41,8 @@ class DataAnalysis:
         return duplicates
 
 
-    def checkData(self , sampleValue : float):
+    def checkData(self , sampleValue):
         #Function checks if data is integer multiples and if there are no duplicates
-        #sample value is the value of the furthest distance that you consider to still be an integer multiple of the fundamental
         listOfNonInt = []
         badData = 0
         closest_values = []
@@ -76,11 +73,10 @@ class DataAnalysis:
             print(f"There are {badData} entries that either aren't integer multiples of the fundamental or are duplicates.")
         return listOfNonInt
 
-    def checkDataTextFile(self, sampleValue : float, fileName : str) -> list:
+    def checkDataTextFile(self, sampleValue, fileName):
         #Function checks if data is integer multiples and if there are no duplicates
         badData = 0
         closest_values = []
-        nonInt = []
         for i, value in enumerate(self.array):
             #This part checks if it's less than whatever value you set the sampleValue to be 
             if abs(value - round(value)) >= sampleValue:
@@ -91,7 +87,6 @@ class DataAnalysis:
                     with open(f"{fileName}", "a") as f:
                         f.write(f'There\'s a non-integer multiple at entry #{i + 1}. Entry: "{value}"\n')
                     badData += 1
-                    nonInt.append(value)
             else:
                 pass
         #we're going to run the findDuplicates function with the parameter closest_values which is the list of all of the whole numbers or bad decimal data
@@ -110,4 +105,3 @@ class DataAnalysis:
         else:
             with open(f"{fileName}", "a") as f:
                 f.write(f"There are {badData} entries that either aren't integer multiples of the fundamental or are duplicates.\n")
-        return nonInt

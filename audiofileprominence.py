@@ -1011,10 +1011,6 @@ class AudioFileProminence:
         da = DataAnalysis(list)
         listOfRepeats = da.checkData(sampleValue)
         print(da.findDuplicates(listOfRepeats))
-        
-'''
-commented out because I did not finish and test these methods
-
 
     @staticmethod
     def interpolate(point1: tuple, point2: tuple) -> float:
@@ -1075,7 +1071,7 @@ commented out because I did not finish and test these methods
         roots = np.array(AudioFileProminence.find_roots(cotangent_sum_numerator))
 
         return roots*kmax/samplerate
-'''
+
 
 
 
