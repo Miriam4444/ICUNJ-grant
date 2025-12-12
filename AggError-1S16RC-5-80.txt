@@ -1,0 +1,118 @@
+1S16RC01.wav, fundamental = 281, mean error = 0.048, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC02.wav, fundamental = 281, mean error = 0.036, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC04.wav, fundamental = 281, mean error = 0.04, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC05.wav, fundamental = 282, mean error = 0.035, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC06.wav, fundamental = 300, mean error = 0.024, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC07.wav, fundamental = 300, mean error = 0.032, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC08.wav, fundamental = 300, mean error = 0.022, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC09.wav, fundamental = 300, mean error = 0.021, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC10.wav, fundamental = 300, mean error = 0.013, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC11.wav, fundamental = 310, mean error = 0.015, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC12.wav, fundamental = 310, mean error = 0.025, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC13.wav, fundamental = 310, mean error = 0.019, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC14.wav, fundamental = 310, mean error = 0.023, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC15.wav, fundamental = 309, mean error = 0.032, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC16.wav, fundamental = 322, mean error = 0.021, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC17.wav, fundamental = 323, mean error = 0.014, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC18.wav, fundamental = 322, mean error = 0.017, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC20.wav, fundamental = 322, mean error = 0.016, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC21.wav, fundamental = 328, mean error = 0.058, # datapoints = 16, # removed = 0
+There's a non-integer multiple at entry #12. Entry: "11.361942214317542"
+No duplicates in converted values.
+There are 1 entries that either aren't integer multiples of the fundamental or are duplicates.
+1S16RC22.wav, fundamental = 328, mean error = 0.045, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC23.wav, fundamental = 330, mean error = 0.032, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC24.wav, fundamental = 330, mean error = 0.029, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC25.wav, fundamental = 330, mean error = 0.094, # datapoints = 19, # removed = 0
+There's a non-integer multiple at entry #12. Entry: "11.381460476008336"
+There's a non-integer multiple at entry #13. Entry: "11.557414070010113"
+There's a non-integer multiple at entry #16. Entry: "12.548228308233458"
+No duplicates in converted values.
+There are 3 entries that either aren't integer multiples of the fundamental or are duplicates.
+1S16RC27.wav, fundamental = 347, mean error = 0.021, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC28.wav, fundamental = 346, mean error = 0.027, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC29.wav, fundamental = 346, mean error = 0.028, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC30.wav, fundamental = 346, mean error = 0.023, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC31.wav, fundamental = 365, mean error = 0.028, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC32.wav, fundamental = 364, mean error = 0.031, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC34.wav, fundamental = 366, mean error = 0.018, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC35.wav, fundamental = 367, mean error = 0.012, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC36.wav, fundamental = 386, mean error = 0.046, # datapoints = 16, # removed = 0
+There's a non-integer multiple at entry #12. Entry: "11.510849126663649"
+No duplicates in converted values.
+There are 1 entries that either aren't integer multiples of the fundamental or are duplicates.
+1S16RC37.wav, fundamental = 386, mean error = 0.043, # datapoints = 17, # removed = 0
+There's a non-integer multiple at entry #13. Entry: "12.751972376494088"
+There's a non-integer multiple at entry #15. Entry: "13.265425198834944"
+No duplicates in converted values.
+There are 2 entries that either aren't integer multiples of the fundamental or are duplicates.
+1S16RC38.wav, fundamental = 385, mean error = 0.037, # datapoints = 16, # removed = 0
+There's a non-integer multiple at entry #14. Entry: "13.251819251105328"
+No duplicates in converted values.
+There are 1 entries that either aren't integer multiples of the fundamental or are duplicates.
+1S16RC39.wav, fundamental = 386, mean error = 0.015, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+1S16RC40.wav, fundamental = 386, mean error = 0.008, # datapoints = 15, # removed = 0
+No duplicates in converted values.
+Array is integer multiples with no repeating values.
+mean of mean absolute errors = 0.029111111111111112
+{11.4: 2, 11.5: 1, 11.6: 1, 12.5: 1, 12.8: 1, 13.3: 2}
